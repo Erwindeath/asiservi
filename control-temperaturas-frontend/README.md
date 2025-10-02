@@ -35,7 +35,7 @@ Aplicación SPA construida con Vue 3, Vite y TailwindCSS para la gestióin de fo
 - `src/composables/` lógica reutilizable para formularios, reportes y detalle
 - `src/types/` definiciones TypeScript compartidas con la API
 
-## Integraci�n con la API
+## Integración con la API
 - El CORS está configurado para `http://localhost:5173` en el backend
 - Asegúrate de que la API esté corriendo antes de usar la aplicación
 - Ajusta `VITE_API_URL` si la API se hospeda en un dominio o puerto diferente

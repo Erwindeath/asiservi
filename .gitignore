@@ -1,0 +1,17 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.vs/
+.vscode/
+
+# Node/Vue
+node_modules/
+dist/
+.env
+.env.*.local
+
+# General
+.DS_Store
+Thumbs.db

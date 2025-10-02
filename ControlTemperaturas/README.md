@@ -14,7 +14,7 @@ API REST construida con ASP.NET Core 8, Entity Framework Core y SQL Server. Prop
 - `ControlTemperaturas.Domain`  entidades de dominio
 - `ControlTemperaturas.Tests` pruebas unitarias e integraciones con xUnit
 
-## Configuraci�n inicial
+## Configuración inicial
 1. Clonar el repositorio y ubicarte en `ControlTemperaturas/`.
 2. Revisar `ControlTemperaturas.API/appsettings.json` y actualizar la cadena de conexión `DefaultConnection` con tus credenciales de SQL Server.
    ```json
