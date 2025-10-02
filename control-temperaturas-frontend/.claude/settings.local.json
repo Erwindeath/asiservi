@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/Core i7/Documents/asiservi/ControlTemperaturas/ControlTemperaturas.API/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

@@ -1,0 +1,38 @@
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\bin\Debug\net8.0\ControlTemperaturas.Infrastructure.deps.json
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\bin\Debug\net8.0\ControlTemperaturas.Infrastructure.runtimeconfig.json
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\bin\Debug\net8.0\ControlTemperaturas.Infrastructure.dll
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\bin\Debug\net8.0\ControlTemperaturas.Infrastructure.pdb
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\bin\Debug\net8.0\ControlTemperaturas.Application.dll
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\bin\Debug\net8.0\ControlTemperaturas.Domain.dll
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\bin\Debug\net8.0\ControlTemperaturas.Domain.pdb
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\bin\Debug\net8.0\ControlTemperaturas.Application.pdb
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\obj\Debug\net8.0\ControlTemperaturas.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\obj\Debug\net8.0\ControlTemperaturas.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\obj\Debug\net8.0\ControlTemperaturas.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\obj\Debug\net8.0\ControlTemperaturas.Infrastructure.AssemblyInfo.cs
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\obj\Debug\net8.0\ControlTemperaturas.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\obj\Debug\net8.0\ControlT.40807125.Up2Date
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\obj\Debug\net8.0\ControlTemperaturas.Infrastructure.dll
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\obj\Debug\net8.0\refint\ControlTemperaturas.Infrastructure.dll
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\obj\Debug\net8.0\ControlTemperaturas.Infrastructure.pdb
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\obj\Debug\net8.0\ControlTemperaturas.Infrastructure.genruntimeconfig.cache
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\obj\Debug\net8.0\ref\ControlTemperaturas.Infrastructure.dll
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\bin\Debug\net8.0\ControlTemperaturas.Infrastructure.deps.json
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\bin\Debug\net8.0\ControlTemperaturas.Infrastructure.runtimeconfig.json
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\bin\Debug\net8.0\ControlTemperaturas.Infrastructure.dll
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\bin\Debug\net8.0\ControlTemperaturas.Infrastructure.pdb
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\bin\Debug\net8.0\ControlTemperaturas.Application.dll
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\bin\Debug\net8.0\ControlTemperaturas.Domain.dll
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\bin\Debug\net8.0\ControlTemperaturas.Domain.pdb
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\bin\Debug\net8.0\ControlTemperaturas.Application.pdb
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\obj\Debug\net8.0\ControlTemperaturas.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\obj\Debug\net8.0\ControlTemperaturas.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\obj\Debug\net8.0\ControlTemperaturas.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\obj\Debug\net8.0\ControlTemperaturas.Infrastructure.AssemblyInfo.cs
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\obj\Debug\net8.0\ControlTemperaturas.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\obj\Debug\net8.0\ControlT.40807125.Up2Date
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\obj\Debug\net8.0\ControlTemperaturas.Infrastructure.dll
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\obj\Debug\net8.0\refint\ControlTemperaturas.Infrastructure.dll
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\obj\Debug\net8.0\ControlTemperaturas.Infrastructure.pdb
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\obj\Debug\net8.0\ControlTemperaturas.Infrastructure.genruntimeconfig.cache
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Infrastructure\obj\Debug\net8.0\ref\ControlTemperaturas.Infrastructure.dll

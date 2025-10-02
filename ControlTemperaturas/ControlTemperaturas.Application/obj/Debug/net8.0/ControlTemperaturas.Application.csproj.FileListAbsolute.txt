@@ -1,0 +1,30 @@
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Application\bin\Debug\net8.0\ControlTemperaturas.Application.deps.json
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Application\bin\Debug\net8.0\ControlTemperaturas.Application.dll
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Application\bin\Debug\net8.0\ControlTemperaturas.Application.pdb
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Application\bin\Debug\net8.0\ControlTemperaturas.Domain.dll
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Application\bin\Debug\net8.0\ControlTemperaturas.Domain.pdb
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Application\obj\Debug\net8.0\ControlTemperaturas.Application.csproj.AssemblyReference.cache
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Application\obj\Debug\net8.0\ControlTemperaturas.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Application\obj\Debug\net8.0\ControlTemperaturas.Application.AssemblyInfoInputs.cache
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Application\obj\Debug\net8.0\ControlTemperaturas.Application.AssemblyInfo.cs
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Application\obj\Debug\net8.0\ControlTemperaturas.Application.csproj.CoreCompileInputs.cache
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Application\obj\Debug\net8.0\ControlT.21C35EE6.Up2Date
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Application\obj\Debug\net8.0\ControlTemperaturas.Application.dll
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Application\obj\Debug\net8.0\refint\ControlTemperaturas.Application.dll
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Application\obj\Debug\net8.0\ControlTemperaturas.Application.pdb
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Application\obj\Debug\net8.0\ref\ControlTemperaturas.Application.dll
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Application\bin\Debug\net8.0\ControlTemperaturas.Application.deps.json
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Application\bin\Debug\net8.0\ControlTemperaturas.Application.dll
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Application\bin\Debug\net8.0\ControlTemperaturas.Application.pdb
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Application\bin\Debug\net8.0\ControlTemperaturas.Domain.dll
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Application\bin\Debug\net8.0\ControlTemperaturas.Domain.pdb
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Application\obj\Debug\net8.0\ControlTemperaturas.Application.csproj.AssemblyReference.cache
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Application\obj\Debug\net8.0\ControlTemperaturas.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Application\obj\Debug\net8.0\ControlTemperaturas.Application.AssemblyInfoInputs.cache
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Application\obj\Debug\net8.0\ControlTemperaturas.Application.AssemblyInfo.cs
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Application\obj\Debug\net8.0\ControlTemperaturas.Application.csproj.CoreCompileInputs.cache
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Application\obj\Debug\net8.0\ControlT.21C35EE6.Up2Date
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Application\obj\Debug\net8.0\ControlTemperaturas.Application.dll
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Application\obj\Debug\net8.0\refint\ControlTemperaturas.Application.dll
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Application\obj\Debug\net8.0\ControlTemperaturas.Application.pdb
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Application\obj\Debug\net8.0\ref\ControlTemperaturas.Application.dll

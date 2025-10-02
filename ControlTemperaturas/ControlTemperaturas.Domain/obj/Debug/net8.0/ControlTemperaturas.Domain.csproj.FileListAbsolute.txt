@@ -1,0 +1,22 @@
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Domain\bin\Debug\net8.0\ControlTemperaturas.Domain.deps.json
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Domain\bin\Debug\net8.0\ControlTemperaturas.Domain.dll
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Domain\bin\Debug\net8.0\ControlTemperaturas.Domain.pdb
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Domain\obj\Debug\net8.0\ControlTemperaturas.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Domain\obj\Debug\net8.0\ControlTemperaturas.Domain.AssemblyInfoInputs.cache
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Domain\obj\Debug\net8.0\ControlTemperaturas.Domain.AssemblyInfo.cs
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Domain\obj\Debug\net8.0\ControlTemperaturas.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Domain\obj\Debug\net8.0\ControlTemperaturas.Domain.dll
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Domain\obj\Debug\net8.0\refint\ControlTemperaturas.Domain.dll
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Domain\obj\Debug\net8.0\ControlTemperaturas.Domain.pdb
+C:\Users\Core i7\Documents\asiservi\ControlTemperaturas\ControlTemperaturas.Domain\obj\Debug\net8.0\ref\ControlTemperaturas.Domain.dll
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Domain\bin\Debug\net8.0\ControlTemperaturas.Domain.deps.json
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Domain\bin\Debug\net8.0\ControlTemperaturas.Domain.dll
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Domain\bin\Debug\net8.0\ControlTemperaturas.Domain.pdb
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Domain\obj\Debug\net8.0\ControlTemperaturas.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Domain\obj\Debug\net8.0\ControlTemperaturas.Domain.AssemblyInfoInputs.cache
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Domain\obj\Debug\net8.0\ControlTemperaturas.Domain.AssemblyInfo.cs
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Domain\obj\Debug\net8.0\ControlTemperaturas.Domain.csproj.CoreCompileInputs.cache
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Domain\obj\Debug\net8.0\ControlTemperaturas.Domain.dll
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Domain\obj\Debug\net8.0\refint\ControlTemperaturas.Domain.dll
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Domain\obj\Debug\net8.0\ControlTemperaturas.Domain.pdb
+C:\Users\usuario\Desktop\asiservi\ControlTemperaturas\ControlTemperaturas.Domain\obj\Debug\net8.0\ref\ControlTemperaturas.Domain.dll
